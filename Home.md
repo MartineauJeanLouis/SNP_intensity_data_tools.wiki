@@ -506,17 +506,21 @@ Users should also cite the original publications and software resources underlyi
 
 # 14. References
 
-## PennCNV
-
 Wang K, Li M, Hadley D, Liu R, Glessner J, Grant SFA, Hakonarson H, Bucan M. **PennCNV: an integrated hidden Markov model designed for high-resolution copy number variation detection in whole-genome SNP genotyping data.** *Genome Research*. 2007;17(11):1665–1674. doi:10.1101/gr.6861907.
-
-## Snakemake
 
 Köster J, Rahmann S. **Snakemake—a scalable bioinformatics workflow engine.** *Bioinformatics*. 2012;28(19):2520–2522. doi:10.1093/bioinformatics/bts480.
 
-## gtc2vcf
-
 Genovese G. **gtc2vcf — conversion of Illumina and Affymetrix microarray data using the bcftools plugin framework.**
+
+Petr Danecek, James K Bonfield, Jennifer Liddle, John Marshall, Valeriu Ohan, Martin O Martin-Almeda, Andrew Weller, Bhupinder Singh, Shane McCarthy, Richard Durbin, Twelve years of SAMtools and BCFtools, GigaScience, Volume 10, Issue 2, February 2021, giab008, https://doi.org/10.1093/gigascience/giab008
+
+Li, H., et al. (2009). The Sequence Alignment/Map format and SAMtools. Bioinformatics, 25(16), 2078–2079.
+
+Bonfield JK, Marshall J, Danecek P, Li H, Ohan V, Whitwham A, Keane T, Davies RM, HTSlib: C library for reading/writing high-throughput sequencing data, GigaScience (2021) 10(2) giab007
+
+Narasimhan V, Danecek P, Scally A, Xue Y, Tyler-Smith C, and Durbin R, BCFtools/RoH: a hidden Markov model approach for detecting autozygosity from next-generation sequencing data, Bioinformatics (2016) 32(11) 1749-51
+
+Danecek P, McCarthy SA, HipSci Consortium, and Durbin R, A Method for Checking Genomic Integrity in Cultured Cell Lines from SNP Genotyping Data, PLoS One (2016) 11(5) e0155014
 
 ---
 
