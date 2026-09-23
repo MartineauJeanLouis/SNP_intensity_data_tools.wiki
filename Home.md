@@ -99,7 +99,7 @@ This separation allows the same workflow logic to be reused across projects whil
 
 <div align="center">
 <img src="images/Figure_1_Software_Architecture.png" height= "50%" width="50%">
-</a>
+</div>
 
 **Figure 1.** Modular architecture of SNP Intensity Data Tools. Project configuration controls the Snakemake workflow, which coordinates processing modules, analytical scripts, external bioinformatics tools, reference resources, and generated outputs.
 
@@ -121,7 +121,7 @@ The principal processing path is:
 
 <div align="center">
 <img src="images/Figure_2_End_to_End_Workflow.png" height= "50%" width="50%">
-</a>
+</div>
 
 **Figure 2.** End-to-end processing implemented by SNP Intensity Data Tools. Raw Illumina IDAT intensity data are converted and processed to obtain genotype and intensity measurements. Quality control is performed before sample-specific files are prepared for CNV detection, aggregation, and visualization.
 
@@ -187,7 +187,7 @@ The workflow automatically prepares the required information from upstream proce
 
 <div align="center">
 <img src="images/Figure_3_Integrated_CNV_Calling.png" height= "50%" width="50%">
-</a>
+</div>
 
 **Figure 3.** Integration of PennCNV within the workflow. Quality-controlled sample intensity measurements, cohort-derived PFB information, and required PennCNV model resources are connected to the CNV-calling stage. Sample-specific CNV results and execution logs are retained for downstream analysis.
 
@@ -205,7 +205,7 @@ Once common resources have been generated, individual samples can be analyzed in
 
 <div align="center">
 <img src="images/Figure_4_Sample_Level_Parallelization.png" height= "50%" width="50%">
-</a>
+</div>
 
 **Figure 4.** Sample-level parallelization. After common resources have been prepared, individual samples can be distributed across independent PennCNV jobs. Completed calls are subsequently combined during cohort-level aggregation.
 
@@ -243,7 +243,7 @@ Outputs are organized around three principal analytical categories:
 
 <div align="center">
 <img src="images/Figure_5_Output_Organization.png" height= "50%" width="50%">
-</a>
+</div>
 
 **Figure 5.** Organization of the principal analytical outputs. Results are grouped into quality-control information, processed sample-level data, and CNV-analysis products.
 
@@ -302,7 +302,7 @@ This orchestration layer is central to the workflow design. Instead of requiring
 
 <div align="center">
 <img src="images/Figure_6_Snakemake_Workflow_Orchestration.png" height= "70%" width="70%">
-</a>
+</div>
 
 **Figure 6. Snakemake orchestration of the SNP Intensity Data Tools workflow.** Representative workflow execution using five available CPU cores. Snakemake constructs the DAG of required jobs and identifies the processing rules needed to generate the requested outputs. The displayed execution plan includes environment and reference preparation, IDAT-to-GTC conversion, GTC-to-TSV conversion, parsing and quality control, CNV sample extraction, PennCNV PFB generation, CNV aggregation, and visualization. Independent operations can subsequently be scheduled according to workflow dependencies and available computational resources.
 
@@ -320,7 +320,7 @@ Probe-level performance is particularly relevant to CNV analysis because CNV inf
 
 <div align="center">
 <img src="images/Figure_7A_Probe_Call_Rate.png" height= "70%" width="70%">
-</a>
+</div>
 
 **Figure 7A. Probe-level genotype call rate across the SNP array.** Probes are ordered by increasing call rate. The majority of probes show call rates close to 1.0, while a relatively small subset displays reduced genotype-call completeness. Probe-level call rate provides a measure of marker reliability across the analyzed samples and helps identify genomic markers that may provide weaker support for downstream CNV analysis.
 
@@ -336,7 +336,7 @@ This sample-level QC step is important before CNV analysis because poor overall 
 
 <div align="center">
 <img src="images/Figure_7B_Sample_Genotyping_Success_Rate.png" height= "70%" width="70%">
-</a>
+</div>
 
 **Figure 7B. Sample-level genotyping success rate.** Samples are ordered by increasing genotyping success rate, representing the proportion of SNP-array probes successfully genotyped within each sample. In this execution, all displayed samples show high genotyping success rates, exceeding approximately 99.5%, with limited variation across the cohort. This metric provides a global assessment of sample-level genotyping completeness before downstream CNV interpretation.
 
@@ -420,7 +420,7 @@ Different algorithms use different statistical assumptions and may identify diff
 
 <div align="center">
 <img src="images/Figure_9_Future_Multi_Caller_Architecture.png" height= "50%" width="50%">
-</a>
+</div>
 
 **Figure 9.** Proposed evolution toward a multi-caller CNV framework. A common quality-controlled SNP-array intensity representation could support PennCNV and additional CNV-detection algorithms. Caller-specific results could subsequently be harmonized for comparative, concordance, and consensus analyses.
 
